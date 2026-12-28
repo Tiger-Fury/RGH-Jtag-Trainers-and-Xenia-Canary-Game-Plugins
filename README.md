@@ -2,6 +2,9 @@
 
 Viper Reignited is a multi-game trainer for **Xbox 360 RGH/JTAG consoles** and **Xenia Canary**.
 
+UPDATE
+28/12/2026 I haven't forgotten about this a big update is pending, i just thought it would be pointless updating to new archives for a few games a bigger update is coming
+
 I originally ended support for the Viper trainer in 2015, then revived it in January 2025 as Viper Reignited. As of November 2026, it has grown beyond a revamp: it now uses a **brand-new trainer engine built from the ground up**.
 
 Existing engines had limitations and oversights that made developing new trainers more difficult. Although I wrote workarounds, they still depended on the same underlying backend. This new engine addresses those problems directly, with:
