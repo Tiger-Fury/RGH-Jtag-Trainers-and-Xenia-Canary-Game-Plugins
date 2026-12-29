@@ -21,11 +21,11 @@ The trainers scan for and adapt to game code, reducing the need for separate ver
 
 Your game must have a supported **Title ID**. Some games, such as Gears of War 2, have releases with different Title IDs.
 
-See the [Supported Game List](Supported%20Games.md).
+See the [Supported Game List](Supported%20Games.md) for all 14 supported titles and their available cheats.
 
 ## Xbox 360 — RGH/JTAG
 
-Launch `Trainer_loader.xex` to load `trainer.xex` into memory, then start a supported game.
+Keep `Trainer_loader.xex` and `Trainer.xex` together. Launch `Trainer_loader.xex` to load the trainer into memory, then start a supported game. Reboot the console before replacing a resident trainer.
 
 ## Xenia Canary
 
@@ -37,17 +37,17 @@ Because supplied hashes do not always match everyone's games, I now provide a **
 
 ### Installation
 
-Place `plugins.toml` and `trainer.xex` together inside a folder named after your game's Title ID:
+Extract the Xenia package's `plugins` folder into your Xenia Canary directory. Each supported Title ID has its own folder containing a `plugins.toml` template and `Trainer.xex`:
 
 ```text
 Xenia/
 └── plugins/
     └── YOUR_TITLE_ID/
         ├── plugins.toml
-        └── trainer.xex
+        └── Trainer.xex
 ```
 
-Replace `YOUR_TITLE_ID` with your supported game's Title ID.
+Use the folder matching your game's Title ID. Do not use `Trainer_loader.xex` in Xenia.
 
 ### Finding Your Module Hash
 
@@ -55,7 +55,7 @@ Replace `YOUR_TITLE_ID` with your supported game's Title ID.
 2. Close Xenia.
 3. Open `xenia.log` and search for `Module Hash:`.
 4. Open the supplied `plugins.toml` template in Notepad.
-5. Enter your game's module hash in the corresponding field and save the file.
+5. Replace both `0000000000000000` placeholder hash values (the game hash and plugin hash) with your game's module hash, then save the file.
 
 Repeat this if you change to a game version or Title Update with a different module hash.
 
